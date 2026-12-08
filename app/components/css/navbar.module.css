@@ -1,0 +1,68 @@
+.header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	height: 5rem;
+	padding: 0 7rem;
+
+	.logo {
+		font-size: 1.8rem;
+		font-weight: 700;
+
+		span {
+			color: var(--primary);
+		}
+	}
+
+	.navigation {
+		display: flex;
+		height: 100%;
+		align-items: center;
+		justify-content: center;
+
+		a,
+		button {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			font-size: 18px;
+			text-decoration: none;
+			color: white;
+			height: 100%;
+			width: 7rem;
+			font-weight: 700;
+			transition: all 0.3s ease;
+			background: none;
+			border: none;
+			cursor: pointer;
+			font-family: inherit;
+
+			&:hover {
+				background-color: var(--secondary);
+				color: var(--textPrimary);
+			}
+		}
+
+		button {
+			&:hover {
+				background-color: red;
+				color: var(--surface);
+			}
+		}
+	}
+}
+
+@media (max-width: 768px) {
+	.header {
+		padding: 0 1.5rem;
+
+		.navigation {
+			a,
+			button {
+				width: auto;
+				padding: 0 0.8rem;
+				font-size: 14px;
+			}
+		}
+	}
+}
